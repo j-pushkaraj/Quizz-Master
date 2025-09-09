@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2>My Quiz History</h2>
+    <div class="card">
+        <div class="card-body">
+            <div class="list-group">
+                {% for quiz, score in completed_quizzes %}
+                <div class="list-group-item">
+                    <h5>{{ quiz.title }}</h5>
+                    <p>Score: {{ score.score }}/{{ score.total_questions }}</p>
+                    <p>Attempted on: {{ score.attempt_date.strftime('%Y-%m-%d %H:%M') }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

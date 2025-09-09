@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1>QUIZZ MASTER</h1>
+    <p>Discover a fun and engaging way to test your knowledge!</p>
+    <a href="{{ url_for('auth.login') }}" class="btn btn-primary">Login</a>
+    <a href="{{ url_for('auth.signup') }}" class="btn btn-outline-light">Sign Up</a>
+</div>
+{% endblock %}

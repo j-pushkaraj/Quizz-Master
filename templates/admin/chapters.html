@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2>Manage Chapters - {{ subject.name }}</h2>
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Add New Chapter</h5>
+                    <form method="POST">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Chapter Name</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="description" class="form-label">Description</label>
+                            <textarea class="form-control" id="description" name="description"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Add Chapter</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Chapter List</h5>
+                    <div class="list-group">
+                        {% for chapter in subject.chapters %}
+                        <div class="list-group-item">
+                            <h6>{{ chapter.name }}</h6>
+                            <p>{{ chapter.description }}</p>
+                            <div class="btn-group">
+                                <a href="{{ url_for('quizz.create', chapter_id=chapter.id) }}" 
+                                   class="btn btn-sm btn-primary">Add Quiz</a>
+                                <a href="{{ url_for('admin.delete_chapter', chapter_id=chapter.id) }}" 
+                                   class="btn btn-sm btn-danger">Delete</a>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

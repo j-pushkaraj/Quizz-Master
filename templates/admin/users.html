@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2 class="text-center mb-4">Manage Users</h2>
+    <div class="card">
+        <div class="card-body">
+            <div class="list-group">
+                {% for user in users %}
+                <div class="list-group-item">
+                    <h5>{{ user.name }}</h5>
+                    <p>Email: {{ user.email }}</p>
+                    <p>Class: {{ user.classes }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

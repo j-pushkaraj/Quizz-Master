@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2 class="text-center mb-4">Welcome, {{ name }}</h2>
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Available Quizzes</h5>
+                    <div class="list-group">
+                        {% for quiz in available_quizzes %}
+                        <div class="list-group-item">
+                            <h6>{{ quiz.title }}</h6>
+                            <p>Duration: {{ quiz.duration }} minutes</p>
+                            <a href="{{ url_for('quizz.take_quiz', quiz_id=quiz.id) }}" 
+                               class="btn btn-primary btn-sm">Take Quiz</a>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Your Scores</h5>
+                    <div class="list-group">
+                        {% for score, quiz in user_scores %}
+                        <div class="list-group-item">
+                            <h6>{{ quiz.title }}</h6>
+                            <p>Score: {{ score.score }}/{{ score.total_questions }}</p>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

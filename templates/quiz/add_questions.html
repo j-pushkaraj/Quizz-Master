@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2>Add Questions - {{ quiz.title }}</h2>
+    <div class="card">
+        <div class="card-body">
+            <form method="POST">
+                <div class="mb-3">
+                    <label for="question_text" class="form-label">Question</label>
+                    <textarea class="form-control" id="question_text" name="question_text" required></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="option1" class="form-label">Option 1</label>
+                    <input type="text" class="form-control" id="option1" name="option1" required>
+                </div>
+                <div class="mb-3">
+                    <label for="option2" class="form-label">Option 2</label>
+                    <input type="text" class="form-control" id="option2" name="option2" required>
+                </div>
+                <div class="mb-3">
+                    <label for="option3" class="form-label">Option 3</label>
+                    <input type="text" class="form-control" id="option3" name="option3" required>
+                </div>
+                <div class="mb-3">
+                    <label for="option4" class="form-label">Option 4</label>
+                    <input type="text" class="form-control" id="option4" name="option4" required>
+                </div>
+                <div class="mb-3">
+                    <label for="correct_answer" class="form-label">Correct Answer</label>
+                    <select class="form-control" id="correct_answer" name="correct_answer" required>
+                        <option value="1">Option 1</option>
+                        <option value="2">Option 2</option>
+                        <option value="3">Option 3</option>
+                        <option value="4">Option 4</option>
+                    </select>
+                </div>
+                <button type="submit" name="add_another" class="btn btn-secondary">Add Another Question</button>
+                <button type="submit" class="btn btn-primary">Finish</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

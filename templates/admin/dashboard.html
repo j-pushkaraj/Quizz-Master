@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h2 class="text-center mb-4">Admin Dashboard</h2>
+    
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Total Users</h5>
+                    <p class="card-text display-4">{{ total_users }}</p>
+                    <a href="{{ url_for('admin.manage_users') }}" class="btn btn-primary">Manage Users</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Total Quizzes</h5>
+                    <p class="card-text display-4">{{ total_quizzes }}</p>
+                    <a href="{{ url_for('admin.manage_quizzes') }}" class="btn btn-primary">Manage Quizzes</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Total Subjects</h5>
+                    <p class="card-text display-4">{{ total_subjects }}</p>
+                    <a href="{{ url_for('admin.manage_subjects') }}" class="btn btn-primary">Manage Subjects</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
