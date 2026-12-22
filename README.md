@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:581c87,50:9333ea,100:3b82f6&height=210&section=header&text=Quiz%20Master&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Hierarchical%20Timed%20Assessment%20%26%20Score%20Tracking%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Quiz Master Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:581c87,50:9333ea,100:3b82f6&height=210&section=header&text=Quiz%20Master&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Hierarchical%20Timed%20Assessment%20and%20Score%20Tracking%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Quiz Master Banner" />
 
 <p>
   <a href="https://github.com/j-pushkaraj/Quizz-Master/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Quizz-Master?style=for-the-badge&color=9333ea&logo=github" alt="GitHub Stars" /></a>
