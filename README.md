@@ -65,7 +65,7 @@ flowchart TD
         PublicUI["Landing & Auth Pages (/, /login, /signup)"]
         AdminUI["Admin Console (/admin/*)"]
         UserUI["Student Dashboard & History (/user/*)"]
-        ExamUI["Timed Quiz Runner (/quiz/take/<id>)"]
+        ExamUI["Timed Quiz Runner (/quiz/take/:id)"]
     end
 
     subgraph Controllers["Flask MVC Blueprints (app.py - Port 5000)"]
@@ -81,7 +81,7 @@ flowchart TD
         QuizM["Quiz & Question Models"]
     end
 
-    DB[("SQLite (instance/quiz_master.db)")]
+    DB[("SQLite - instance/quiz_master.db")]
 
     PublicUI --> AuthBP
     AdminUI --> AdminBP
