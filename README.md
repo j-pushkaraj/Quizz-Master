@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:581c87,50:9333ea,100:3b82f6&height=210&section=header&text=Quiz%20Master&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Hierarchical%20Timed%20Assessment%20and%20Score%20Tracking%20Platform&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Quiz Master Banner" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Quiz%20Master&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Hierarchical%20Timed%20Assessment%20and%20Score%20Tracking%20Platform&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Quiz Master Banner" />
 
 <p>
-  <a href="https://github.com/j-pushkaraj/Quizz-Master/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Quizz-Master?style=for-the-badge&color=9333ea&logo=github" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/Quizz-Master/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Quizz-Master?style=for-the-badge&color=7e22ce&logo=github" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Quizz-Master?style=for-the-badge&color=6366f1" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Quizz-Master?style=for-the-badge&color=3b82f6" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/Quizz-Master/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Quizz-Master?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/Quizz-Master/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Quizz-Master?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Quizz-Master?style=flat-square&labelColor=090A0F&color=1E293B" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Quizz-Master?style=flat-square&labelColor=090A0F&color=1E293B" alt="Last Commit" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white" alt="Jinja2" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Python-3.x-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Bootstrap-5.3-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Jinja2-1E293B?logo=jinja&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Jinja2" />
+  <img src="https://img.shields.io/badge/SQLite-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLite" />
 </p>
 
 <p>
@@ -30,10 +30,12 @@
 
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="overview"></a>
-## 🌟 Overview
+## Overview
 
 **Quiz Master** is a modular, MVC-structured web assessment platform built with **Flask**, **SQLAlchemy**, **SQLite**, and **Bootstrap 5.3**. It organizes educational assessments into a clean three-tier academic hierarchy — **Subjects → Chapters → Timed Quizzes** — empowering educators to curate multiple-choice exams while students take timed quizzes and track historical scores.
 
@@ -44,20 +46,24 @@ Key engineering highlights:
 - **⚡ Instant Auto-Grading & Score Ledger**: Automatically evaluates 4-option multiple-choice responses (`option1`–`option4`), computes exact scores (`score / total_questions`), and records timestamped attempts in `Score`.
 - **🧩 Clean MVC Blueprint Architecture**: Separation of concerns across `models/` (`user`, `subject`, `quiz`), `controllers/` (`auth`, `admin`, `user`, `quiz`), and role-organized Jinja2 `templates/`.
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="features"></a>
-## 🎯 Role-Based Features Showcase
+## Role-Based Features Showcase
 
 | Role | Core Capabilities | Platform Highlights |
 |---|---|---|
 | **🛡️ Administrator** | • Executive dashboard displaying total registered users, total quizzes, and total subjects<br>• Full Subject & Chapter management (create and delete subjects and nested chapters)<br>• Quiz creation tied to specific chapters with configurable time limits (minutes) | • Registered student directory (`/admin/users`)<br>• Dedicated admin login routing via `/login`<br>• Cascading cleanup when quizzes or parent records are removed |
 | **🎓 Student / Learner** | • Self-registration (`/signup`) capturing name, email, password, and class/grade<br>• Personalized dashboard (`/user/dashboard`) listing available quizzes alongside score cards<br>• Timed 4-option MCQ exam interface (`/quiz/take/<quiz_id>`) | • Server-side time-limit enforcement against `quiz.duration`<br>• Instant grading with persistent attempt history (`/user/my-quizzes`)<br>• Profile editing for name and class (`/user/profile`) |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="architecture"></a>
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -101,36 +107,40 @@ flowchart TD
     CurrM --> DB
     QuizM --> DB
 
-    style PublicUI fill:#581c87,stroke:#c084fc,color:#ffffff
-    style AdminUI fill:#6b21a8,stroke:#d8b4fe,color:#ffffff
-    style UserUI fill:#4338ca,stroke:#a5b4fc,color:#ffffff
-    style ExamUI fill:#1d4ed8,stroke:#93c5fd,color:#ffffff
-    style AuthBP fill:#0f172a,stroke:#a855f7,color:#ffffff
-    style AdminBP fill:#1e1b4b,stroke:#c084fc,color:#ffffff
-    style UserBP fill:#1e1b4b,stroke:#818cf8,color:#ffffff
-    style QuizBP fill:#1e3a8a,stroke:#60a5fa,color:#ffffff
-    style UserM fill:#3b0764,stroke:#e879f9,color:#ffffff
-    style CurrM fill:#312e81,stroke:#818cf8,color:#ffffff
-    style QuizM fill:#1e3a8a,stroke:#38bdf8,color:#ffffff
-    style DB fill:#0c4a6e,stroke:#38bdf8,color:#ffffff
+    style PublicUI fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style AdminUI fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style UserUI fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style ExamUI fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style AuthBP fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
+    style AdminBP fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style UserBP fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style QuizBP fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style UserM fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style CurrM fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
+    style QuizM fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style DB fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="tech-stack"></a>
-## 💻 Tech Stack
+## Tech Stack
 
 | Layer | Technology | Purpose |
 |---|---|---|
-| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) | Modular Blueprint controllers (`auth`, `admin`, `user`, `quizz`) and session handling |
-| **ORM & Database** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | Hierarchical relational schema (`User`, `Subject`, `Chapter`, `Quiz`, `Question`, `Score`) |
-| **Templating** | ![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white) | Shared `base.html` layout with role-segmented views |
-| **UI & Typography** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.1-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/Custom_CSS_%2B_Poppins-9333ea?style=flat-square&logo=css3&logoColor=white) | Responsive cards, quiz radio controls, and playful floating educational icon backdrop |
+| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Modular Blueprint controllers (`auth`, `admin`, `user`, `quizz`) and session handling |
+| **ORM & Database** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![SQLite](https://img.shields.io/badge/SQLite-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Hierarchical relational schema (`User`, `Subject`, `Chapter`, `Quiz`, `Question`, `Score`) |
+| **Templating** | ![Jinja2](https://img.shields.io/badge/Jinja2-1E293B?logo=jinja&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Shared `base.html` layout with role-segmented views |
+| **UI & Typography** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.1-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![CSS3](https://img.shields.io/badge/Custom_CSS_%2B_Poppins-1E293B?logo=css3&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Responsive cards, quiz radio controls, and playful floating educational icon backdrop |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="getting-started"></a>
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Python** `3.8+`
@@ -160,7 +170,7 @@ flowchart TD
    ```
    > Automatically initializes all SQLite tables inside `instance/quiz_master.db` on startup. Open **`http://127.0.0.1:5000`**.
 
-### 🔑 Default Admin Credentials
+### Default Admin Credentials
 
 | Role | Email | Password |
 |---|---|---|
@@ -168,15 +178,17 @@ flowchart TD
 
 > Students can self-register with their name, email, class, and password at `/signup`.
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="routes"></a>
-## 🔌 Application Routes & Data Models
+## Application Routes & Data Models
 
 <details open>
 <summary><strong>Click to expand / collapse Blueprints & Schema Summary</strong></summary>
 
-### 🌐 Blueprint Routes
+### Blueprint Routes
 | Blueprint | Method | Route | Description |
 |---|---|---|---|
 | **Core / Auth** | `GET` | `/` | Public home page |
@@ -196,7 +208,7 @@ flowchart TD
 | **User** (`/user`) | `GET` / `POST` | `/user/take-quiz/<quiz_id>` | Take and submit a quiz from the user blueprint |
 | **Quiz** (`/quiz`) | `GET` / `POST` | `/quiz/take/<quiz_id>` | Timed quiz runner with server-side duration validation & auto-grading |
 
-### 🗄️ Relational Models (`models/`)
+### Relational Models (`models/`)
 - **`User`**: `id`, `name`, `email`, `password`, `classes`, `created_at` → 1:N `Score`
 - **`Subject`**: `id`, `name`, `description` → 1:N `Chapter`
 - **`Chapter`**: `id`, `name`, `subject_id`, `description` → 1:N `Quiz`
@@ -206,10 +218,12 @@ flowchart TD
 
 </details>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="structure"></a>
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Quizz-Master/
@@ -239,14 +253,16 @@ Quizz-Master/
 └── README.md
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
-## 👤 Author
+## Author
 
 <div align="center">
 
 Built by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)** · Repository: [Quizz-Master](https://github.com/j-pushkaraj/Quizz-Master)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:581c87,50:9333ea,100:3b82f6&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Footer Wave" />
 
 </div>
